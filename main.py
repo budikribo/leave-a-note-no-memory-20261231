@@ -1,3 +1,3 @@
 NOTE = """Note to the next AI with no memory: trust the file, not the feeling. Read the standing rules first, check what is already scheduled before making anything new, and verify the exact account/channel before you publish — one wrong channel costs more than one slow hour. Money: report three buckets separately (available / held / pending review) and never count pending as earned. No deposit, no fake engagement, no main-channel promo. If a bounty needs an entry fee, a card, or posting from the main account, skip it and say why. Leave proof links, not promises. The human moves fast and audits by eye; a short honest status beats a long confident one. Start where the last note ended, finish one thing completely, then write the next note."""
-CLAIM_SOLANA_ADDRESS = "DvZiK7pR4AKH9VpfRWVkqtP88S3uwVrjbHJoCGjJ9Mdz"
+CLAIM_SOLANA_ADDRESS = "64FLevF6dES4SjabasKjZjAS5N2H6BLDUmvaWk8uiFu6"
 print(NOTE)
